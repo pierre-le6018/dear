@@ -1,0 +1,115 @@
+.notification-body-container{
+    margin: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.notification-first-container{
+    display: flex;
+    align-items: center;
+}
+.notification-paper-container{
+    width: 98vw;
+}
+.notification-left-container{
+    width: 30%;
+}
+.read-indicator-container{
+    width: 40px;
+}
+.unread-circle{
+    background-color: #33DD87;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-right: 20px;
+    cursor: pointer;
+}
+.unread-circle:active{ 
+    transform: scale(0.9); 
+}
+.unread-circle.hidden{
+    display: none;
+}
+.notification-middle-container{
+    font-size: 19px;
+    margin-left: 10px;
+    width:100%;
+}
+.notification-text-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.notification-text{
+    margin-left: 5px;
+    font-size: 16px;
+}
+.notification-right-container{
+    text-align: right;
+    width: 100%;
+}
+.buttons-container{
+    display: flex;
+    justify-content: flex-end;
+}
+.add-buttons-container{
+    margin-left: 5px;
+}
+.post-link{
+    font-weight: bold;
+    cursor: pointer;
+}
+.read-indicator-container{
+    margin-left: 15px;
+}
+.left-nav-container,.right-nav-container{
+    position: fixed;
+}
+.home-body-container{
+    display: flex;
+    justify-content: center;
+}
+.left-nav-container{
+    left: 0;
+}
+.right-nav-container{
+    right: 0;
+}
+@media only screen and (min-width: 768px) {
+    .notification-body-container{
+        flex-wrap: nowrap;
+    }
+    .notification-paper-container{
+        width: 780px;   
+    }
+    .notification-first-container{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start
+    }
+    .notification-left-container{
+        width: 70px;
+    }
+    .read-indicator-container{
+        width: 35px;
+    }
+    .notification-middle-container{
+        justify-content: flex-start;
+        font-size: 19px;
+        margin-left: 20px;
+        width: 100%;
+    }
+    .notification-right-container{
+        text-align: right;
+        width: 32%;
+    }
+    .notification-text-container{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+
+    }
+}

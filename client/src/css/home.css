@@ -1,0 +1,68 @@
+.body-container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 75px;
+}
+.home-body-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 75px;
+}
+.posts-body-container{
+    height: 90.5vh;
+    margin-top: 5px;
+    width: 100vw;
+}
+.right-nav-container{
+    display: none;
+}
+.loading-screen{
+    position: fixed;
+    left: 50%;
+    top: 50%;
+}
+.MuiCircularProgress-colorPrimary.MuiCircularProgress-indeterminate{
+    color: #33DD87;
+}
+@media only screen and (min-width: 768px) {
+    .body-container{
+        padding-top: 0;
+    }
+    .posts-body-container{
+        width: 100%;
+    }
+    .right-nav-container{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px 0 0;
+    }
+    .left-nav-container{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 20px;
+    }
+    ::-webkit-scrollbar { 
+    width: 10px; 
+    } 
+
+    /* Track */ 
+    ::-webkit-scrollbar-track { 
+        background:rgba(0,0,0,0); 
+        border-radius: 5px; 
+    } 
+
+    /* Handle */ 
+    ::-webkit-scrollbar-thumb { 
+        background: #666; 
+        border-radius: 5px; 
+    } 
+
+    /* Handle on hover */ 
+    ::-webkit-scrollbar-thumb:hover { 
+        background: #33DD87; 
+    }
+}
